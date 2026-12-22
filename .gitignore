@@ -1,0 +1,13 @@
+# MATLAB generated cache and temporary files, NOT the editable .slx model
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.slx.autosave
+*.m~
+*.mex*
+# Python environments and cache
+__pycache__/
+.venv/
+venv/
+.DS_Store
